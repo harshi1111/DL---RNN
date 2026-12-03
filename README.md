@@ -96,4 +96,4 @@ train_losses = train_model(model, train_loader, criterion, optimizer, epochs=20)
 
 
 ## RESULT
-Thus, a Recurrent Neural Network (RNN) model for predicting stock prices using historical closing price data has been developed successfully.Include your result here
+Thus, a Recurrent Neural Network (RNN) model for predicting stock prices using historical closing price data has been developed successfully.
